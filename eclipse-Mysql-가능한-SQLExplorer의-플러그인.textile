@@ -1,0 +1,61 @@
+SQL Explorer를 설치하기 위해서는 우선 eclipse 메뉴에서 Help >> Install New Softwares…를 선택한다. 그럼 Install 창이 실행되는데, 여기서 오른쪽 상단의 Add 버튼을 선택한다.
+
+ 
+
+
+ 
+그럼 위의 창과 같은 Add Repository 창이 뜨는데, Location에 SQL Explorer를 설치할 수 있는 플러그인 다운로드 주소인 http://eclipsesql.sourceforge.net/를 입력하고 OK를 클릭한다. 위의 그림에서 나는 이미 위치가 저장되어 있기 때문에 Duplication location이라는 에러가 뜬 상태다.
+
+ 
+
+
+ 
+잠깐 기다리면 eclipse가 설치할 수 있는 플러그인을 검색하고 목록에 띄우게 되는데, 위의 그림과 같이 SQL Explorer이 목록에 뜬다. 이름 앞에 있는 박스에 체크 표시를 하고 Next를 클릭한다.
+
+ 
+
+
+ 
+이제 SQL Explorer 플러그인을 설치한다. 별다른 질문이 없으니 Finish가 표시될 때 까지 Next를 클릭하다 Finish가 뜨면 클릭한다.
+
+다음으로 MySQL의 Java Connector가 필요하다. 이는 아래의 MySQL의 홈페이지에서 ZIP 파일로 구성된 것을 다운로드하면 된다.
+
+MySQL Java Connector 다운로드
+(http://dev.mysql.com/downloads/connector/j/5.0.html)
+ZIP으로 구성된 파일을 다운로드 한 후에 압축을 해제하고 자신의  PC의 적당한 곳에 옮긴다. 나는 C:\Program Files (x86)\MySQL\Connector Java 5.0.8로 옮겼다.
+
+
+ 
+실제로 어려운(하지만 그렇게 어렵지 않은) 부분은 MySQL을 연결하는 부분이다. 일단 eclipse의 메뉴에서 Window >> Preferences를 선택하면 Preference 창이 뜬다. 여기서 SQL Explorer >> JDBC Drivers를 선택하면 오른쪽에 MySQL Driver가 X로 표시되어 있는 것을 볼 수 있다. 이것을 선택하고 Edit 버튼을 클릭한다.
+
+ 
+
+
+ 
+그럼 위와 같이 Change Driver 창이 뜨는데, 여기서 Extra Class Path 탭을 선택하고 Add JARs…를 눌러서 아까 다운로드해서 압축을 해제했던 MySQL Java Connector를 선택한다. 해당 디렉토리에 들어가면 .jar 파일이 하나 있으므로 이를 선택하면 된다. 이제 List Drivers를 클릭하면 아래쪽에 Driver Class Name이 com.mysql.jdbc.Driver가 뜬다. OK를 클릭한다.
+
+설정이 제대로 되었다면 Preferences 창에서 MySQL Driver에 표시되어 있던 X 마크가 사라지고 체크 표시가 되어 있을 것이다.
+
+ 
+
+
+ 
+이제 플러그인의 설정은 모두 완료된 것이고, MySQL을 연결하여 사용하면 된다. Localhost의 MySQL을 연결하기 위하여 위의 그림과 같이 Create New Connection Profile 버튼을 클릭한다.
+
+ 
+
+
+ 
+Create New Connection Profile 창이 뜨면 Name에 적당한 이름을 주고 URL에 jdbc:mysql://localhost/{db이름}을 준다. 만약 외부 remote host를 연결한다면 remote host의 IP 주소를 입력하면 된다. User와 Password를 입력하고 OK를 클릭한다.
+
+ 
+
+
+ 
+이제 연결을 위한 모든 작업이 완료되었다. host의 이름을 마우스 오른쪽 클릭하면 컨텍스트 메뉴가 뜨는데, 여기서 Connect를 선택하면 eclipse에서 MySQL을 연결할 수 있다.
+
+ 
+
+
+ 
+https://espada4897.wordpress.com/2013/11/18/%EC%9D%B4%ED%81%B4%EB%A6%BD%EC%8A%A4-mysql-%EA%B0%80%EB%8A%A5%ED%95%9C-sqlexplorer%EC%9D%98-%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8/
