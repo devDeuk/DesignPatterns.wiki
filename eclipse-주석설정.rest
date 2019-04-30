@@ -102,3 +102,47 @@
 
 
 출처: https://discafe.tistory.com/entry/이클립스-주석-설정 [긍정적인 개발자의 꿈]
+
+
+type
+/**
+  * @FileName : ${file_name}
+  * @Project : ${project_name}
+  * @Date : ${date} 
+  * @작성자 : ${user}
+  * @변경이력 :
+  * @프로그램 설명 :
+  */
+
+method 
+/**
+  * @Method Name : ${enclosing_method}
+  * @작성일 : ${date}
+  * @작성자 : ${user}
+  * @변경이력 : 
+  * @Method 설명 :
+  * ${tags}
+  */
+
+/**
+
+  ${date} : Current date (현재 날짜)
+  ${dollar} : The dollar symbol (달러문양)
+  ${enclosing_type} : The type enclosing the method (선택된 메소드의 타입)
+  ${file_name} : Name of the enclosing compilation (선택된 편집파일 이름)
+  ${package_name} : Name of the enclosing package (선택된 패키지 이름)
+  ${project_name} : Name of the enclosing project (선택된 프로젝트 이름)
+  ${tags} : Generated Javadoc tags (@param, @return...) (Javedoc 태그 생성)
+  ${time} : Current time (현재 시간)
+  ${todo} : Todo task tag ('해야할일'태그 생성)
+  ${type_name} : Name of the current type (현재 타입의 이름)
+  ${user} : User name (사용자 이름)
+  ${year} : Current year (현재 연도)
+
+*/
+
+
+
+
+
+
